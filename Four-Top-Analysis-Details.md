@@ -97,3 +97,6 @@ In summary, the following variables have been selected:
 - Scalar sum of the momenta of jets identified as b jets $H_T^{b}$.
 - Ratio between the scalar sum of the transverse momenta (pT) of the four highest pT jets in the event and the HT of the remaining jets in the event $H_t^{rat}$.
 - The $H_T$ of each event.
+
+Acknowledgements
+Thanks to Alejandro Gomez @alefisico for all the facilities at the beginning of this project. 
