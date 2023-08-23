@@ -67,8 +67,7 @@ The analysis code for muons and electrons was executed, taking into account the 
 
 <ul>
   <li> The luminosity utilized for this analysis is 2256.38 $pb^{-1}$, which is the same as the value calculated for this particular dataset in the CMS Open Data Workshop 2022.
-  <li> For the sake of simplicity in the analysis, only the "ttbar" and "tttt" channels are considered (for the muon+jets channel).
-</ul>
+  <li> For the sake of simplicity in the analysis, only the "ttbar", W+jets and tW backgrounds are considered
 
 #### Please note the following:
  - A basic understanding of Python, Coffea, and Awkward libraries is required. For further comprehension about Coffea, visit https://coffeateam.github.io/coffea/index.html.
