@@ -99,4 +99,5 @@ In summary, the following variables have been selected:
 - The $H_T$ of each event.
 
 Acknowledgements
-Thanks to Alejandro Gomez @alefisico for all the facilities at the beginning of this project. 
+
+Thanks to [Alejandro Gomez Espinosa](https://github.com/alefisico) for all the facilities at the beginning of this project. 
